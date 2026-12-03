@@ -2,6 +2,10 @@
 
 An interactive Rock-Paper-Scissors web application built with React, TypeScript, and Vite.
 
+## Live Demo
+
+[Play Rock Paper Scissors](https://shuyunshen.github.io/rock-paper-scissors/)
+
 ## Features
 
 - Interactive gameplay against a randomized computer opponent
